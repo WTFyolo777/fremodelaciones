@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checklist de Publicación - F Remodelación</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #0D47A1 0%, #1976D2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            color: #0D47A1;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .checklist {
+            list-style: none;
+        }
+        
+        .checklist li {
+            padding: 15px;
+            margin-bottom: 10px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-left: 4px solid #1976D2;
+        }
+        
+        .checkbox {
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+            accent-color: #1976D2;
+        }
+        
+        .checked {
+            background: #e8f5e9;
+            border-left-color: #4caf50;
+        }
+        
+        .section-title {
+            color: #0D47A1;
+            font-weight: 700;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .progress {
+            margin-top: 30px;
+            background: #f0f0f0;
+            border-radius: 8px;
+            overflow: hidden;
+            height: 30px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .progress-bar {
+            background: linear-gradient(90deg, #1976D2, #42A5F5);
+            height: 100%;
+            transition: width 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        button {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn-reset {
+            background: #f44336;
+            color: white;
+        }
+        
+        .btn-reset:hover {
+            background: #d32f2f;
+            transform: translateY(-2px);
+        }
+        
+        .btn-ir {
+            background: #1976D2;
+            color: white;
+        }
+        
+        .btn-ir:hover {
+            background: #0D47A1;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✅ Checklist de Publicación</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 30px;">
+            Verifica que todo esté listo antes de publicar tu página
+        </p>
+        
+        <ul class="checklist" id="checklist">
+            <li class="section-title" style="border-left: none;">📦 Configuración Técnica</li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Logo (logo.png) reemplazado</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Estilos CSS verificados</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Sitemap.xml actualizado con dominio</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Robots.txt configurado</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>.htaccess en el servidor</span>
+            </li>
+            
+            <li class="section-title" style="border-left: none;">🌐 Dominio y Hosting</li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Dominio comprado (fremodelaciones.com)</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Hosting contratado con HTTPS</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Certificado SSL activo</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>DNS apuntando correctamente</span>
+            </li>
+            
+            <li class="section-title" style="border-left: none;">📧 Formularios y Contacto</li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Email Formspree verificado</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Teléfono WhatsApp correcto (5642329169)</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Botón flotante WhatsApp funcional</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Formulario de contacto envía mensajes</span>
+            </li>
+            
+            <li class="section-title" style="border-left: none;">📊 SEO y Analytics</li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Google Analytics configurado</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Google Search Console verificado</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Sitemap enviado a Google</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Meta tags correctos</span>
+            </li>
+            
+            <li class="section-title" style="border-left: none;">📱 Responsividad</li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Testeado en celular (375px)</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Testeado en tablet (768px)</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Testeado en desktop (1200px+)</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Velocidad aceptable (&lt;3s carga)</span>
+            </li>
+            
+            <li class="section-title" style="border-left: none;">🔒 Seguridad</li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Headers de seguridad activos</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>HTTPS en todas las URLs</span>
+            </li>
+            <li>
+                <input type="checkbox" class="checkbox">
+                <span>Formulario CSRF protegido</span>
+            </li>
+        </ul>
+        
+        <div class="progress">
+            <div class="progress-bar" id="progressBar" style="width: 0%">
+                <span id="progressText">0%</span>
+            </div>
+        </div>
+        
+        <div class="button-group">
+            <button class="btn-reset" onclick="resetChecklist()">Reiniciar</button>
+            <button class="btn-ir" onclick="window.location.href='index.html'">Ir a página</button>
+        </div>
+    </div>
+    
+    <script>
+        const checkboxes = document.querySelectorAll('.checkbox');
+        const checklist = document.getElementById('checklist');
+        
+        // Cargar estado guardado
+        checkboxes.forEach((checkbox, index) => {
+            const saved = localStorage.getItem(`item-${index}`);
+            if (saved === 'true') {
+                checkbox.checked = true;
+                checkbox.closest('li').classList.add('checked');
+            }
+            
+            checkbox.addEventListener('change', () => {
+                localStorage.setItem(`item-${index}`, checkbox.checked);
+                checkbox.closest('li').classList.toggle('checked');
+                updateProgress();
+            });
+        });
+        
+        function updateProgress() {
+            const total = checkboxes.length;
+            const checked = document.querySelectorAll('.checkbox:checked').length;
+            const percent = Math.round((checked / total) * 100);
+            
+            document.getElementById('progressBar').style.width = percent + '%';
+            document.getElementById('progressText').textContent = percent + '%';
+        }
+        
+        function resetChecklist() {
+            checkboxes.forEach((checkbox, index) => {
+                checkbox.checked = false;
+                localStorage.removeItem(`item-${index}`);
+                checkbox.closest('li').classList.remove('checked');
+            });
+            updateProgress();
+        }
+        
+        updateProgress();
+    </script>
+</body>
+</html>

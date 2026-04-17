@@ -1,0 +1,560 @@
+/* ====================================
+   F REMODELACIÓN Y DEMOLICIÓN
+   Hoja de estilos principal
+   ==================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
+
+/* ====== VARIABLES Y RESETS ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --amarillo-gancho: #1976D2;
+    --negro-confianza: #0D47A1;
+    --rojo-urgencia: #42A5F5;
+    --blanco-pureza: #ffffff;
+    --verde-wa: #1565C0;
+    --azul-claro-extra: #64B5F6;
+    --gris-claro: #f9f9f9;
+    --borde: #e0e0e0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* ====== BOTÓN FLOTANTE WHATSAPP ====== */
+.btn-whatsapp {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: var(--verde-wa);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: transform 0.3s;
+    text-decoration: none;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.1);
+}
+
+/* ====== SECCIÓN HERO ====== */
+.hero {
+    background: linear-gradient(135deg, rgba(26,26,26,0.95) 0%, rgba(0,0,0,0.8) 100%), 
+                url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 900px;
+    padding: 20px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.logo-container {
+    margin-bottom: 30px;
+}
+
+.logo-img {
+    max-width: 200px;
+    height: auto;
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3));
+    border-radius: 10px;
+    background-color: rgba(255,255,255,0.1);
+    padding: 10px;
+}
+
+.nombre-empresa {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nombre-empresa span {
+    color: var(--amarillo-gancho);
+}
+
+.nombre-contratista {
+    font-size: 1.3rem;
+    color: var(--amarillo-gancho);
+    margin-bottom: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.frase-gancho {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    line-height: 1.3;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.frase-sub {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    opacity: 0.95;
+    font-style: italic;
+}
+
+.lema {
+    font-size: 1.5rem;
+    color: var(--amarillo-gancho);
+    font-weight: 700;
+    margin: 25px 0;
+    padding: 15px;
+    border-top: 2px solid var(--amarillo-gancho);
+    border-bottom: 2px solid var(--amarillo-gancho);
+    display: inline-block;
+}
+
+/* ====== BOTONES ====== */
+.btn-container {
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-principal,
+.btn-secundario,
+.btn-whatsapp-hero {
+    padding: 18px 40px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s;
+    border: 3px solid;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-principal {
+    background-color: var(--amarillo-gancho);
+    color: #000;
+    border-color: var(--amarillo-gancho);
+    font-weight: 800;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 10px 20px rgba(25, 118, 210, 0.3);
+}
+
+.btn-principal:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(25, 118, 210, 0.5);
+    background-color: #1565c0;
+}
+
+.btn-secundario {
+    background-color: transparent;
+    color: white;
+    border-color: white;
+}
+
+.btn-secundario:hover {
+    background-color: white;
+    color: #000;
+}
+
+.btn-whatsapp-hero {
+    background-color: var(--verde-wa);
+    color: white;
+    border-color: var(--verde-wa);
+}
+
+.btn-whatsapp-hero:hover {
+    background-color: #128c7e;
+    border-color: #128c7e;
+}
+
+/* ====== SECCIONES GENERALES ====== */
+section {
+    padding: 80px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: var(--negro-confianza);
+    position: relative;
+}
+
+h2:after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 5px;
+    background-color: var(--amarillo-gancho);
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+/* ====== SECCIÓN SERVICIOS ====== */
+.servicios {
+    background-color: var(--gris-claro);
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.servicio-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-bottom: 5px solid var(--amarillo-gancho);
+    position: relative;
+    overflow: hidden;
+}
+
+.servicio-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.servicio-card i {
+    font-size: 3rem;
+    color: var(--amarillo-gancho);
+    margin-bottom: 20px;
+}
+
+.servicio-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--negro-confianza);
+}
+
+.servicio-card p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.etiqueta-especial {
+    position: absolute;
+    top: 15px;
+    right: -30px;
+    background-color: var(--rojo-urgencia);
+    color: white;
+    padding: 5px 40px;
+    transform: rotate(45deg);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* ====== SECCIÓN PORQUE ====== */
+.porque {
+    background-color: var(--negro-confianza);
+    color: white;
+}
+
+.porque h2 {
+    color: white;
+}
+
+.porque h2:after {
+    background-color: var(--amarillo-gancho);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    text-align: center;
+}
+
+.feature-item {
+    padding: 20px;
+}
+
+.feature-item i {
+    font-size: 3rem;
+    color: var(--amarillo-gancho);
+    margin-bottom: 20px;
+}
+
+.feature-item h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: var(--amarillo-gancho);
+}
+
+.frase-emocional {
+    font-size: 1.1rem;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* ====== SECCIÓN CONTACTO ====== */
+.contacto {
+    background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
+}
+
+.contacto-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+}
+
+.info-contacto {
+    background-color: var(--negro-confianza);
+    color: white;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.info-contacto h3 {
+    color: var(--amarillo-gancho);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.dato-contacto {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1.1rem;
+}
+
+.dato-contacto i {
+    color: var(--amarillo-gancho);
+    font-size: 1.3rem;
+    width: 30px;
+}
+
+.dato-contacto a {
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.dato-contacto a:hover {
+    opacity: 0.8;
+}
+
+.urgencia-box {
+    background-color: rgba(25, 118, 210, 0.1);
+    border-left: 4px solid var(--amarillo-gancho);
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 5px;
+}
+
+/* ====== FORMULARIO ====== */
+.formulario {
+    padding: 60px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--negro-confianza);
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid var(--borde);
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: var(--amarillo-gancho);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-enviar {
+    width: 100%;
+    background-color: var(--rojo-urgencia);
+    color: white;
+    padding: 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #1565c0;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(25, 118, 210, 0.3);
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.footer-nombre {
+    color: var(--amarillo-gancho);
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* ====== ANIMACIONES ====== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ====== MEDIA QUERIES - RESPONSIVE ====== */
+@media (max-width: 768px) {
+    .nombre-empresa {
+        font-size: 2.5rem;
+    }
+    
+    .frase-gancho {
+        font-size: 1.5rem;
+    }
+    
+    .contacto-wrapper {
+        grid-template-columns: 1fr;
+    }
+    
+    .info-contacto,
+    .formulario {
+        padding: 40px 30px;
+    }
+    
+    .btn-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-principal,
+    .btn-secundario,
+    .btn-whatsapp-hero {
+        width: 100%;
+        max-width: 300px;
+        justify-content: center;
+    }
+    
+    .btn-whatsapp {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+    
+    section {
+        padding: 50px 15px;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nombre-empresa {
+        font-size: 1.8rem;
+    }
+    
+    .frase-gancho {
+        font-size: 1.2rem;
+    }
+    
+    .lema {
+        font-size: 1.1rem;
+        padding: 10px;
+    }
+    
+    .servicio-card {
+        padding: 25px 15px;
+    }
+    
+    .formulario {
+        padding: 30px 15px;
+    }
+}

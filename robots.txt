@@ -1,0 +1,13 @@
+# Robots.txt para F Remodelación y Demolición
+# Permite a los motores de búsqueda indexar el sitio
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap
+Sitemap: https://fremodelaciones.com/sitemap.xml
+
+# Delay para bots agresivos (en segundos)
+Crawl-delay: 1
