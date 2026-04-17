@@ -1,0 +1,43 @@
+╔══════════════════════════════════════════════════════════════════╗
+║  PUBLICAR EN NETLIFY CON URL: https://fremodelaciones.netlify.app  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+✅ INSTRUCCIONES FINALES (5 MINUTOS):
+
+PASO 1️⃣ - VE A NETLIFY
+─────────────────────
+URL: https://app.netlify.com/drop
+
+PASO 2️⃣ - ARRASTRA LA CARPETA
+──────────────────────────────
+Carpeta: C:\Users\yolodarck\Desktop\Fremodelaciones
+
+O arrastra el ZIP:
+   C:\Users\yolodarck\Desktop\Fremodelaciones.zip
+
+PASO 3️⃣ - ESPERA LA SUBIDA
+──────────────────────────
+Puede tomar 1-2 minutos. Verás un progreso.
+
+PASO 4️⃣ - RENOMBRA EL SITIO
+────────────────────────────
+Una vez publicado:
+
+1. Ve a: Settings → Site Settings
+2. En "Site name" cambia a: fremodelaciones
+3. Guarda los cambios
+4. Abre: https://fremodelaciones.netlify.app
+
+✨ ¡LISTO! Tu página estará publicada.
+
+═══════════════════════════════════════════════════════════════════
+
+RESULTADO FINAL:
+
+   🌐 URL: https://fremodelaciones.netlify.app
+   📱 100% Responsive
+   🔒 HTTPS automático
+   ⚡ CDN global
+   🚀 Deploy automático (si conectas GitHub)
+
+═══════════════════════════════════════════════════════════════════
